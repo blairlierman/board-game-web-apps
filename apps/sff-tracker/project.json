@@ -19,7 +19,7 @@
         "tsConfig": "apps/sff-tracker/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "assets": [
-          "apps/sff-tracker/src/favicon.ico",
+          "apps/sff-tracker/src/favicon.svg",
           "apps/sff-tracker/src/assets"
         ],
         "styles": [
